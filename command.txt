@@ -1,7 +1,17 @@
-#once in a project to start git
+# 1. once in a project to start git:
 git init
+
+# 2. everytime to add :
 git add .
+
+# 3. everytime to commit:
 git commit -m "first commit"
+
+# 4. Once, usually after the first commit:
 git branch -M main
+
+# 5. Once, when linking your local repo to GitHub: 
 git remote add origin https://github.com/IshfakunMubashira/my-first-github.git
+
+# 6. Every time you want to upload your committed changes to GitHub: 
 git push -u origin main
